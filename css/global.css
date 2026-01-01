@@ -1,0 +1,10 @@
+:root{
+    --primary: #ffffff ;
+    --opsi: #000000;
+}
+
+.dark-mode{
+    background: var(--opsi);
+    color: var(--primary);
+}
+
